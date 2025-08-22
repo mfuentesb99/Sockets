@@ -1,0 +1,9 @@
+Archivo de texto ubicado en el servidor
+Puede tener cualquier texto para pruebas y tambien puede estar en cualquier directorio
+Se usa este directorio dentro del mismo proyecto ya que se usara dentro de un contenedor
+Ejemplo
+UNO
+DOS
+TRES
+CUATRO
+CINCO
